@@ -22,9 +22,9 @@ export function CookieConsentBanner() {
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 100, opacity: 0 }}
           transition={{ type: "tween", duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-          className="fixed inset-x-0 bottom-0 z-[95] flex justify-center px-4 pb-4 sm:px-6 sm:pb-6"
+          className="pointer-events-none fixed inset-x-0 bottom-0 z-[95] flex justify-center px-4 pb-4 sm:px-6 sm:pb-6"
         >
-          <div className="flex w-full max-w-3xl flex-col gap-4 rounded-2xl border border-border bg-bg-elevated p-5 shadow-2xl sm:flex-row sm:items-center sm:p-6">
+          <div className="pointer-events-auto flex w-full max-w-3xl flex-col gap-4 rounded-2xl border border-border bg-bg-elevated p-5 shadow-2xl sm:flex-row sm:items-center sm:p-6">
             <span className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent sm:flex">
               <Cookie className="h-5 w-5" />
             </span>
