@@ -24,14 +24,14 @@ export function Lookbook() {
         {images.map((image, i) => (
           <div
             key={i}
-            className="relative aspect-[3/4] w-[65vw] shrink-0 snap-start overflow-hidden rounded-2xl sm:w-[32vw] lg:w-[22vw]"
+            className="relative aspect-[3/4] w-[65vw] shrink-0 snap-start overflow-hidden rounded-sm sm:w-[32vw] lg:w-[22vw]"
           >
             <Image
               src={image.src}
               alt={pickLocale(image.alt, locale)}
               fill
               sizes="(min-width: 1024px) 22vw, (min-width: 640px) 32vw, 65vw"
-              className="object-cover"
+              className="object-cover photo-grade"
             />
           </div>
         ))}

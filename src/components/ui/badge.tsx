@@ -9,7 +9,7 @@ const tones = {
 
 export function Badge({ tone = "neutral", className, children }: { tone?: keyof typeof tones; className?: string; children: React.ReactNode }) {
   return (
-    <span className={clsx("inline-flex items-center rounded-full px-2.5 py-1 text-[0.65rem] font-semibold uppercase tracking-wider", tones[tone], className)}>
+    <span className={clsx("inline-flex items-center rounded-sm px-2.5 py-1 text-[0.65rem] font-semibold uppercase tracking-wider", tones[tone], className)}>
       {children}
     </span>
   );

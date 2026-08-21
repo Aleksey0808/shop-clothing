@@ -56,8 +56,7 @@ export function Footer() {
         <FooterColumn title={t("footer.company")} links={companyLinks} />
 
         <div>
-          <h3 className="text-sm font-semibold">{t("home.newsletter.title")}</h3>
-          <p className="mt-2 max-w-xs text-sm text-fg-muted">{t("home.newsletter.body")}</p>
+          <h3 className="text-sm font-semibold">{t("footer.newsletterTitle")}</h3>
           <div className="mt-4">
             <NewsletterForm />
           </div>

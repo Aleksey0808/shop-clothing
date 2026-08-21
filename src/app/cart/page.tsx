@@ -31,13 +31,13 @@ export default function CartPage() {
           <ul className="divide-y divide-border border-y border-border">
             {linesWithProducts.map((line) => (
               <li key={`${line.slug}-${line.size}-${line.color ?? ""}`} className="flex gap-5 py-6">
-                <div className="relative h-32 w-24 shrink-0 overflow-hidden rounded-xl bg-surface">
+                <div className="relative h-32 w-24 shrink-0 overflow-hidden rounded-sm bg-surface">
                   <Image
                     src={line.product.images[0].src}
                     alt={pickLocale(line.product.images[0].alt, locale)}
                     fill
                     sizes="96px"
-                    className="object-cover"
+                    className="object-cover photo-grade"
                   />
                 </div>
                 <div className="flex flex-1 flex-col">

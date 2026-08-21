@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { ComponentPropsWithoutRef } from "react";
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-full text-sm font-medium tracking-wide transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50 disabled:pointer-events-none active:scale-[0.97]";
+  "inline-flex items-center justify-center gap-2 rounded-sm text-sm font-medium tracking-wide transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50 disabled:pointer-events-none active:scale-[0.97]";
 
 const variants = {
   primary: "bg-accent text-accent-foreground hover:brightness-110 shadow-[0_1px_0_0_rgba(0,0,0,0.08)]",

@@ -38,13 +38,13 @@ export function Header() {
         </div>
       </div>
 
-      <header className="sticky top-0 z-50 border-b border-border bg-bg/85 backdrop-blur-md">
+      <header className="sticky top-0 z-50 border-b border-border bg-bg">
         <Container className="flex h-16 items-center justify-between gap-4">
           <button
             type="button"
             onClick={() => setMenuOpen(true)}
             aria-label={t("header.menu")}
-            className="flex h-9 w-9 items-center justify-center rounded-full text-fg-muted hover:bg-surface-hover md:hidden"
+            className="flex h-9 w-9 items-center justify-center rounded-sm text-fg-muted hover:bg-surface-hover md:hidden"
           >
             <Menu className="h-5 w-5" />
           </button>
@@ -53,14 +53,15 @@ export function Header() {
             COLT
           </Link>
 
-          <nav className="hidden items-center gap-1 md:flex">
+          <nav className="hidden items-center gap-6 md:flex">
             {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="rounded-full px-3.5 py-2 text-sm font-medium text-fg-muted transition-colors hover:bg-surface-hover hover:text-fg"
+                className="group relative py-2 text-sm font-medium text-fg-muted transition-colors hover:text-fg"
               >
                 {t(link.key)}
+                <span className="absolute inset-x-0 -bottom-px h-px origin-left scale-x-0 bg-fg transition-transform duration-300 group-hover:scale-x-100" />
               </Link>
             ))}
           </nav>

@@ -42,7 +42,7 @@ export function Popover({
             transition={{ duration: 0.15, ease: "easeOut" }}
             role="listbox"
             className={clsx(
-              "absolute right-0 z-50 mt-2 min-w-[9rem] overflow-hidden rounded-xl border border-border bg-bg-elevated py-1 shadow-xl",
+              "absolute right-0 z-50 mt-2 min-w-[9rem] overflow-hidden rounded-sm border border-border bg-bg-elevated py-1 shadow-xl",
               panelClassName
             )}
           >

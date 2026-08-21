@@ -14,7 +14,7 @@ export function ProductGallery({ images }: { images: ProductImage[] }) {
 
   return (
     <div>
-      <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-surface">
+      <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm bg-surface">
         <AnimatePresence mode="wait">
           <motion.div
             key={active}
@@ -30,7 +30,7 @@ export function ProductGallery({ images }: { images: ProductImage[] }) {
               fill
               priority
               sizes="(min-width: 1024px) 45vw, 100vw"
-              className="object-cover"
+              className="object-cover photo-grade"
             />
           </motion.div>
         </AnimatePresence>
@@ -48,7 +48,7 @@ export function ProductGallery({ images }: { images: ProductImage[] }) {
                 active === i ? "border-accent" : "border-transparent"
               )}
             >
-              <Image src={image.src} alt={pickLocale(image.alt, locale)} fill sizes="64px" className="object-cover" />
+              <Image src={image.src} alt={pickLocale(image.alt, locale)} fill sizes="64px" className="object-cover photo-grade" />
             </button>
           ))}
         </div>

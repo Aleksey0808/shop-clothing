@@ -1,6 +1,5 @@
 "use client";
 
-import { Star } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 import { useLocale } from "@/lib/i18n/context";
@@ -10,20 +9,18 @@ export function Testimonials() {
 
   return (
     <section className="py-16 sm:py-20">
-      <Container>
+      <Container className="max-w-4xl">
         <Reveal>
           <h2 className="font-display text-2xl sm:text-3xl">{t("home.testimonials.title")}</h2>
         </Reveal>
-        <div className="mt-10 grid gap-6 sm:grid-cols-3">
+        <div className="mt-10 flex flex-col divide-y divide-border border-t border-border">
           {[1, 2, 3].map((n, i) => (
-            <Reveal key={n} delay={i * 0.1} className="rounded-2xl border border-border bg-surface p-6">
-              <div className="flex gap-0.5 text-accent">
-                {Array.from({ length: 5 }).map((_, s) => (
-                  <Star key={s} className="h-4 w-4 fill-current" />
-                ))}
+            <Reveal key={n} delay={i * 0.08} className="grid gap-2 py-8 sm:grid-cols-[auto_1fr] sm:gap-8">
+              <span className="font-display text-3xl leading-none text-accent">&ldquo;</span>
+              <div>
+                <p className="font-display text-xl leading-snug sm:text-2xl">{t(`home.testimonials.${n}.quote`)}</p>
+                <p className="mt-3 text-xs uppercase tracking-wider text-fg-muted">{t(`home.testimonials.${n}.author`)}</p>
               </div>
-              <p className="mt-4 text-sm leading-relaxed">&ldquo;{t(`home.testimonials.${n}.quote`)}&rdquo;</p>
-              <p className="mt-4 text-xs font-medium text-fg-muted">{t(`home.testimonials.${n}.author`)}</p>
             </Reveal>
           ))}
         </div>

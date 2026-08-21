@@ -19,7 +19,7 @@ export default function AboutPage() {
           fill
           priority
           sizes="100vw"
-          className="object-cover"
+          className="object-cover photo-grade"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
         <Container className="relative pb-12 text-white">
@@ -35,22 +35,22 @@ export default function AboutPage() {
           <p>{t("about.body3")}</p>
         </Reveal>
         <Reveal delay={0.1} className="grid grid-cols-2 gap-4">
-          <div className="relative aspect-[3/4] overflow-hidden rounded-2xl">
+          <div className="relative aspect-[3/4] overflow-hidden rounded-sm">
             <Image
               src={HERO_IMAGES.storefront.src}
               alt={pickLocale(HERO_IMAGES.storefront.alt, locale)}
               fill
               sizes="25vw"
-              className="object-cover"
+              className="object-cover photo-grade"
             />
           </div>
-          <div className="relative mt-8 aspect-[3/4] overflow-hidden rounded-2xl">
+          <div className="relative mt-8 aspect-[3/4] overflow-hidden rounded-sm">
             <Image
               src={HERO_IMAGES.coat.src}
               alt={pickLocale(HERO_IMAGES.coat.alt, locale)}
               fill
               sizes="25vw"
-              className="object-cover"
+              className="object-cover photo-grade"
             />
           </div>
         </Reveal>

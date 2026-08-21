@@ -9,15 +9,17 @@ export function NewsletterSection() {
   const { t } = useLocale();
 
   return (
-    <section className="py-16 sm:py-20">
+    <section className="border-y border-border bg-fg py-16 text-bg sm:py-20">
       <Container>
-        <Reveal className="flex flex-col items-center gap-5 rounded-3xl bg-fg px-6 py-16 text-center text-bg sm:px-16">
-          <h2 className="font-display text-3xl sm:text-4xl">{t("home.newsletter.title")}</h2>
-          <p className="max-w-md text-sm text-bg/75">{t("home.newsletter.body")}</p>
-          <div className="mt-2 [&_input]:text-fg [&_form]:bg-bg [&_form]:border-transparent">
-            <NewsletterForm />
+        <Reveal className="grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-end">
+          <div>
+            <h2 className="font-display text-3xl sm:text-4xl">{t("home.newsletter.title")}</h2>
+            <p className="mt-3 max-w-md text-sm text-bg/75">{t("home.newsletter.body")}</p>
           </div>
-          <p className="text-xs text-bg/60">{t("home.newsletter.disclaimer")}</p>
+          <div>
+            <NewsletterForm />
+            <p className="mt-3 text-xs text-bg/60">{t("home.newsletter.disclaimer")}</p>
+          </div>
         </Reveal>
       </Container>
     </section>

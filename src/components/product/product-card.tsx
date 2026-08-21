@@ -23,14 +23,14 @@ export function ProductCard({ product, priority = false }: { product: Product; p
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >
-      <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface">
+      <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-surface">
         <Image
           src={product.images[0].src}
           alt={pickLocale(product.images[0].alt, locale)}
           fill
           priority={priority}
           sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-          className="object-cover transition-all duration-700 ease-out group-hover:scale-105"
+          className="object-cover photo-grade transition-all duration-700 ease-out group-hover:scale-105"
           style={{ opacity: hovered && secondImage ? 0 : 1 }}
         />
         {secondImage && (
@@ -39,7 +39,7 @@ export function ProductCard({ product, priority = false }: { product: Product; p
             alt={pickLocale(secondImage.alt, locale)}
             fill
             sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-            className="object-cover transition-all duration-700 ease-out"
+            className="object-cover photo-grade transition-all duration-700 ease-out"
             style={{ opacity: hovered ? 1 : 0 }}
           />
         )}

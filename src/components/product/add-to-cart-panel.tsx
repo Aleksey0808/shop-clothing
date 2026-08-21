@@ -157,7 +157,7 @@ export function AddToCartPanel({ product, pairedProduct }: { product: Product; p
           className="mt-6 flex items-center gap-3 rounded-xl border border-border p-3 transition-colors hover:border-accent"
         >
           <span className="relative h-14 w-12 shrink-0 overflow-hidden rounded-md bg-surface">
-            <Image src={pairedProduct.images[0].src} alt="" fill sizes="48px" className="object-cover" />
+            <Image src={pairedProduct.images[0].src} alt="" fill sizes="48px" className="object-cover photo-grade" />
           </span>
           <span className="text-sm">
             <span className="block text-fg-muted">

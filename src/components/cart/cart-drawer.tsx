@@ -66,7 +66,7 @@ export function CartDrawer() {
                           alt={pickLocale(line.product.images[0].alt, locale)}
                           fill
                           sizes="80px"
-                          className="object-cover"
+                          className="object-cover photo-grade"
                         />
                       </div>
                       <div className="flex flex-1 flex-col gap-1">

@@ -57,7 +57,7 @@ export function ShopBrowser() {
                 type="button"
                 onClick={() => selectCategory(c)}
                 className={clsx(
-                  "rounded-full border px-4 py-2 text-sm font-medium transition-colors",
+                  "rounded-sm border px-4 py-2 text-sm font-medium transition-colors",
                   category === c
                     ? "border-fg bg-fg text-bg"
                     : "border-border text-fg-muted hover:border-fg hover:text-fg"
@@ -73,7 +73,7 @@ export function ShopBrowser() {
             <select
               value={sort}
               onChange={(e) => setSort(e.target.value as SortKey)}
-              className="rounded-full border border-border bg-bg-elevated px-3 py-2 text-fg outline-none focus-visible:outline-2 focus-visible:outline-accent"
+              className="rounded-sm border border-border bg-bg-elevated px-3 py-2 text-fg outline-none focus-visible:outline-2 focus-visible:outline-accent"
             >
               <option value="featured">{t("shop.sort.featured")}</option>
               <option value="priceAsc">{t("shop.sort.priceAsc")}</option>

@@ -268,7 +268,7 @@ export default function CheckoutPage() {
                           alt={pickLocale(line.product.images[0].alt, locale)}
                           fill
                           sizes="56px"
-                          className="object-cover"
+                          className="object-cover photo-grade"
                         />
                       </div>
                       <div className="flex-1 text-sm">

@@ -29,13 +29,13 @@ export function CategoryTiles() {
         <div className="mt-8 grid gap-5 sm:grid-cols-3">
           {tiles.map((tile, i) => (
             <Reveal key={tile.href} delay={i * 0.08}>
-              <Link href={tile.href} className="group relative block aspect-[4/5] overflow-hidden rounded-2xl">
+              <Link href={tile.href} className="group relative block aspect-[4/5] overflow-hidden rounded-sm">
                 <Image
                   src={tile.image.src}
                   alt={pickLocale(tile.image.alt, locale)}
                   fill
                   sizes="(min-width: 640px) 33vw, 100vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+                  className="object-cover photo-grade transition-transform duration-700 ease-out group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
                 <span className="absolute bottom-5 left-5 font-display text-2xl text-white">{t(tile.key)}</span>

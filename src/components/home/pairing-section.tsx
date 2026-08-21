@@ -17,22 +17,22 @@ export function PairingSection() {
     <section className="py-16 sm:py-20">
       <Container className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
         <Reveal className="relative order-2 grid grid-cols-2 gap-4 lg:order-1">
-          <div className="relative mt-8 aspect-[3/4] overflow-hidden rounded-2xl">
+          <div className="relative mt-8 aspect-[3/4] overflow-hidden rounded-sm">
             <Image
               src={men.images[0].src}
               alt={pickLocale(men.images[0].alt, locale)}
               fill
               sizes="(min-width: 1024px) 25vw, 45vw"
-              className="object-cover"
+              className="object-cover photo-grade"
             />
           </div>
-          <div className="relative aspect-[3/4] overflow-hidden rounded-2xl">
+          <div className="relative aspect-[3/4] overflow-hidden rounded-sm">
             <Image
               src={boys.images[0].src}
               alt={pickLocale(boys.images[0].alt, locale)}
               fill
               sizes="(min-width: 1024px) 25vw, 45vw"
-              className="object-cover"
+              className="object-cover photo-grade"
             />
           </div>
         </Reveal>
